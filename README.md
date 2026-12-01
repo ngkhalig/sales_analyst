@@ -2,74 +2,139 @@
 
 ## 1. Project Overview
 
-This project focuses on analyzing global sales performance across 6 countries using SQL and Power BI. The objective is to evaluate business performance, identify sales trends, and generate insights to support data-driven business decisions.
+This project focuses on analyzing sales performance across 6 countries using SQL and Power BI. The objective is to transform raw sales data into meaningful insights, monitor key business performance indicators, and provide data-driven recommendations to support business decision-making.
 
-## 2. Tools & Technologies
+The analysis covers overall sales performance, monthly trends, product categories, store locations, and payment methods.
 
-- **SQL:** Data querying, data cleaning, data aggregation, and analysis.
-- **Power BI:** Data visualization, KPI monitoring, and interactive dashboard development.
+## 2. Objectives
 
-## 3. Business Objectives
+- Clean, transform, and consolidate sales data from multiple countries.
+- Analyze key business metrics, including revenue, profit, orders, average order value, and discounts.
+- Identify sales trends and performance differences across time, product categories, and locations.
+- Develop an interactive Power BI dashboard to monitor business performance.
+- Provide actionable recommendations based on data insights.
 
-- Evaluate overall sales and profitability.
-- Analyze sales performance across product categories and store locations.
-- Identify monthly and weekly sales trends.
-- Examine the relationship between discounts and profitability.
-- Understand sales distribution across payment methods.
+## 3. Tools & Technologies
 
-## 4. Key Performance Indicators (KPIs)
+| Tool | Purpose |
+|---|---|
+| SQL | Data extraction, consolidation, cleaning, and analysis |
+| Power BI | Data visualization and interactive dashboard development |
+| DAX | KPI calculations and performance metrics |
+
+## 4. Data Preparation
+
+SQL was used to prepare the dataset for analysis through the following steps:
+
+- Consolidated sales data from 6 countries.
+- Checked and handled missing values.
+- Standardized data types to ensure consistency.
+- Prepared structured data for KPI calculation and visualization.
+
+## 5. Key Performance Indicators (KPIs)
+
+The project evaluates business performance using the following metrics:
 
 | KPI | Description |
 |---|---|
-| Total Sales | Overall revenue generated |
-| Total Profit | Total recorded profit |
+| Total Sales | Overall sales revenue |
+| Total Profit | Total profit generated |
 | Total Orders | Number of orders |
-| Average Order Value (AOV) | Average revenue per order |
-| Total Discount | Total discounts given |
+| Average Order Value (AOV) | Average sales value per order |
+| Total Discount | Total discount amount applied |
 
-## 5. Key Insights
+## 6. Dashboard Overview
 
-**1. Monthly Sales Performance**
-- December recorded the highest sales at $0.52M, while June had the lowest sales at $0.24M.
-- Sales increased by approximately 79.2% from June to July, indicating significant fluctuations throughout the year.
+The Power BI dashboard provides an overview of sales performance through interactive visualizations.
 
-**2. Product Category Performance**
-- Home & Kitchen generated the highest revenue at $0.73M, followed by Clothing at $0.71M.
-- Revenue was relatively evenly distributed across product categories, with no single category dominating overall sales.
+**Key analysis areas:**
 
-**3. Daily Sales Trends**
-- Sunday recorded the highest sales at approximately $0.77M.
-- Tuesday had the lowest sales at approximately $0.29M.
-- Sales performance varied across weekdays, suggesting potential differences in customer purchasing patterns.
+- **Sales Overview:** Monitor Total Sales, Total Profit, Total Orders, AOV, and Total Discount.
+- **Monthly Sales Trends:** Track revenue fluctuations over time.
+- **Product Category Analysis:** Compare sales performance across product categories.
+- **Store Location Analysis:** Examine sales and profit performance across locations.
+- **Sales by Weekday:** Identify differences in sales performance across days of the week.
+- **Payment Method Analysis:** Understand the distribution of sales across payment methods.
 
-**4. Payment Method Analysis**
-- Mobile Payment contributed 34.23% of total sales.
-- Credit Card and Cash accounted for 33.07% and 32.70%, respectively.
-- Sales were relatively evenly distributed across the three payment methods.
+## 7. Key Insights
 
-**5. Discount & Profitability**
-- Total discounts amounted to $76.89K.
-- Profit and discount levels varied across store locations, highlighting opportunities to evaluate promotional effectiveness.
+### 7.1 Overall Business Performance
 
-## 6. Business Recommendations
+- Total Sales reached approximately **$4.14M**.
+- Total Profit was approximately **$3.54M**.
+- The business recorded **3,002 orders**.
+- Average Order Value reached approximately **$1.38K**.
+- Total Discount amounted to approximately **$76.89K**.
 
-- **Sales Planning:** Investigate monthly sales fluctuations and develop sales plans aligned with periods of high and low demand.
-- **Product Strategy:** Maintain strong-performing categories while evaluating product profitability to optimize the product portfolio.
-- **Sales Operations:** Review daily sales patterns to support staffing and resource allocation.
-- **Promotion Optimization:** Evaluate discount effectiveness across store locations by comparing revenue and profitability.
+### 7.2 Monthly Sales Trends
 
-## 7. Power BI Dashboard
+- December recorded the highest sales at approximately **$0.52M**.
+- June had the lowest sales at approximately **$0.24M**.
+- Sales varied considerably across months, indicating potential fluctuations in customer demand.
 
-The interactive dashboard provides:
-- Overall sales performance and KPI overview.
-- Monthly and daily sales trends.
-- Sales analysis by product category.
-- Sales distribution by store location.
-- Payment method analysis.
-- Discount and profit comparison.
+### 7.3 Sales Performance by Weekday
 
-Interactive filters: Country, Store Location, Payment Method, Category, and Date.
+- Sunday generated the highest sales at approximately **$0.77M**.
+- Tuesday recorded approximately **$0.29M**.
+- This indicates a notable difference in total sales across weekdays.
 
-## 8. Project Outcome
+### 7.4 Product Category Performance
 
-Developed an interactive Power BI dashboard to monitor sales KPIs, analyze business performance, identify sales trends, and provide data-driven recommendations.
+- Home & Kitchen recorded the highest sales at approximately **$0.73M**.
+- Other categories, including Clothing, Electronics, Sports, Beauty, and Toys, generated relatively similar sales.
+
+### 7.5 Payment Method Distribution
+
+- Mobile Payment: **34.23%**
+- Credit Card: **33.07%**
+- Cash: **32.70%**
+
+Sales were distributed relatively evenly across the three payment methods.
+
+## 8. Business Recommendations
+
+Based on the findings, the following recommendations are proposed:
+
+### 8.1 Optimize Inventory Planning Based on Monthly Sales Trends
+
+December recorded the highest sales, while June had the lowest. This suggests that sales demand may fluctuate throughout the year.
+
+**Recommendation:**
+- Review historical sales patterns to anticipate periods of higher and lower demand.
+- Prioritize inventory replenishment before high-demand periods to reduce the risk of stock shortages.
+- During lower-sales periods, review inventory levels and consider targeted promotions to stimulate demand and minimize excess inventory.
+
+### 8.2 Improve Sales Resource Allocation Across Weekdays
+
+Sunday generated significantly higher total sales than Tuesday, highlighting differences in sales distribution across weekdays.
+
+**Recommendation:**
+- Review sales activities and resource allocation across weekdays.
+- Ensure sufficient staffing and inventory to support high-demand days.
+- Explore targeted promotions or sales campaigns to improve performance on lower-sales days.
+
+### 8.3 Monitor Product Category Performance
+
+Home & Kitchen recorded the highest sales, while other product categories showed relatively similar revenue contributions.
+
+**Recommendation:**
+- Maintain product availability in leading categories.
+- Evaluate product-level sales and profit margins to identify high-potential products.
+- Review underperforming categories to identify opportunities for improvement.
+
+### 8.4 Evaluate Discount Effectiveness
+
+Total discounts reached approximately $76.89K, accounting for around **1.86% of total sales**.
+
+**Recommendation:**
+- Evaluate discount performance by product category and store location.
+- Compare sales and profit performance before and after discounts.
+- Identify promotional activities that generate incremental sales while maintaining profitability.
+
+## 9. Conclusion
+
+This project demonstrates the use of SQL for data preparation and analysis, combined with Power BI for interactive data visualization.
+
+By analyzing sales trends, product categories, store locations, and customer payment methods, the project provides an overview of business performance and identifies opportunities to improve inventory planning, sales resource allocation, and promotional effectiveness.
+
+The analysis highlights how data-driven insights can support better business decisions and operational planning.
